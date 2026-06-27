@@ -1,3 +1,4 @@
+import { Menu } from "lucide-react";
 import Link from "./Link";
 
 const navLinks = [
@@ -30,7 +31,12 @@ const navLinks = [
 
 const NavBar = () => {
     return (
-        <nav>
+        <nav className="flex justify-between mx-6">
+            <span className="flex gap-2">
+                <Menu className="md:hidden"></Menu>
+                <h3>My Navber</h3>
+            </span>
+
 
             <ul className="flex gap-10">
                 {
@@ -49,6 +55,8 @@ const NavBar = () => {
                 <li><a href="/">Home</a></li>
                 <li><a href="/blog">Blog</a></li>
             </ul> */}
+
+            <button>Sign In</button>
         </nav>
     );
 };
